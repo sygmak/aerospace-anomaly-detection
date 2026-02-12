@@ -1,0 +1,6 @@
+AI-Based Aerospace Anomaly Detection Report
+=========================================
+
+Total windows analysed: 1950
+Anomalies detected: 1950
+Threshold: 0.030000
